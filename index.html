@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -65,7 +66,8 @@
       -webkit-tap-highlight-color: transparent;
     }
 
-    html, body {
+    html,
+    body {
       height: 100%;
       background: var(--bg);
       color: var(--text);
@@ -75,7 +77,10 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    button, input, textarea, select {
+    button,
+    input,
+    textarea,
+    select {
       font-family: inherit;
       font-size: inherit;
       color: inherit;
@@ -87,7 +92,10 @@
       background: none;
     }
 
-    button:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible {
+    button:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    select:focus-visible {
       outline: 3px solid var(--blue);
       outline-offset: 2px;
     }
@@ -236,8 +244,15 @@
     }
 
     @keyframes popIn {
-      from { opacity: 0; transform: translateY(8px) scale(0.99); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
+      from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.99);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
     }
 
     /* Títulos */
@@ -272,7 +287,7 @@
       padding: 16px;
     }
 
-    .duo-card + .duo-card {
+    .duo-card+.duo-card {
       margin-top: 12px;
     }
 
@@ -423,9 +438,17 @@
       background: rgba(255, 255, 255, 0.35);
     }
 
-    .duo-progress-fill.blue { background: var(--blue); }
-    .duo-progress-fill.gold { background: var(--gold); }
-    .duo-progress-fill.red { background: var(--red); }
+    .duo-progress-fill.blue {
+      background: var(--blue);
+    }
+
+    .duo-progress-fill.gold {
+      background: var(--gold);
+    }
+
+    .duo-progress-fill.red {
+      background: var(--red);
+    }
 
     /* Meta diária compacta */
     .daily-goal-card {
@@ -481,15 +504,40 @@
       font-weight: 800;
     }
 
-    .badge-navy { background: var(--surface-tint); color: var(--navy); }
-    .badge-blue { background: var(--blue-soft); color: #0b6e9e; }
-    .badge-green { background: var(--green-soft); color: var(--green-text); }
-    .badge-gold { background: var(--gold-soft); color: var(--gold-text); }
-    .badge-red { background: var(--red-soft); color: var(--red-text); }
-    .badge-purple { background: var(--purple-soft); color: var(--purple-lip); }
+    .badge-navy {
+      background: var(--surface-tint);
+      color: var(--navy);
+    }
+
+    .badge-blue {
+      background: var(--blue-soft);
+      color: #0b6e9e;
+    }
+
+    .badge-green {
+      background: var(--green-soft);
+      color: var(--green-text);
+    }
+
+    .badge-gold {
+      background: var(--gold-soft);
+      color: var(--gold-text);
+    }
+
+    .badge-red {
+      background: var(--red-soft);
+      color: var(--red-text);
+    }
+
+    .badge-purple {
+      background: var(--purple-soft);
+      color: var(--purple-lip);
+    }
 
     /* Inputs */
-    .input, .select, .textarea {
+    .input,
+    .select,
+    .textarea {
       width: 100%;
       padding: 11px 14px;
       border-radius: 14px;
@@ -501,7 +549,9 @@
       transition: border-color 0.15s, background 0.15s;
     }
 
-    .input:focus, .select:focus, .textarea:focus {
+    .input:focus,
+    .select:focus,
+    .textarea:focus {
       border-color: var(--blue);
       background: var(--surface);
       outline: none;
@@ -569,7 +619,9 @@
       scrollbar-width: none;
     }
 
-    .pill-row::-webkit-scrollbar { display: none; }
+    .pill-row::-webkit-scrollbar {
+      display: none;
+    }
 
     .pill {
       padding: 7px 14px;
@@ -1115,8 +1167,16 @@
       color: #4f3700;
     }
 
-    .score-ring strong { font-size: 32px; font-weight: 900; line-height: 1; }
-    .score-ring span { font-size: 12px; font-weight: 800; }
+    .score-ring strong {
+      font-size: 32px;
+      font-weight: 900;
+      line-height: 1;
+    }
+
+    .score-ring span {
+      font-size: 12px;
+      font-weight: 800;
+    }
 
     /* Vocabulário */
     .vocab-list {
@@ -1126,7 +1186,9 @@
     }
 
     @media (min-width: 560px) {
-      .vocab-list { grid-template-columns: 1fr 1fr; }
+      .vocab-list {
+        grid-template-columns: 1fr 1fr;
+      }
     }
 
     .vocab-card {
@@ -1185,7 +1247,10 @@
       transition: transform 0.12s;
     }
 
-    .flashcard:active { transform: translateY(3px); border-bottom-width: 3px; }
+    .flashcard:active {
+      transform: translateY(3px);
+      border-bottom-width: 3px;
+    }
 
     .flashcard.flipped {
       background: linear-gradient(160deg, var(--navy) 0%, var(--navy-mid) 100%);
@@ -1194,11 +1259,32 @@
       color: #fff;
     }
 
-    .fc-word { font-size: 30px; font-weight: 900; }
-    .fc-sub { font-size: 14.5px; font-weight: 600; color: var(--text-muted); max-width: 440px; }
-    .flashcard.flipped .fc-sub { color: rgba(255, 255, 255, 0.85); }
-    .fc-hint { font-size: 12.5px; font-weight: 800; color: var(--blue-lip); margin-top: 6px; }
-    .flashcard.flipped .fc-hint { color: var(--gold); }
+    .fc-word {
+      font-size: 30px;
+      font-weight: 900;
+    }
+
+    .fc-sub {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      max-width: 440px;
+    }
+
+    .flashcard.flipped .fc-sub {
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .fc-hint {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--blue-lip);
+      margin-top: 6px;
+    }
+
+    .flashcard.flipped .fc-hint {
+      color: var(--gold);
+    }
 
     /* Dicionário */
     .dict-card {
@@ -1212,9 +1298,22 @@
       gap: 7px;
     }
 
-    .dict-card + .dict-card { margin-top: 10px; }
-    .dict-en { font-size: 16.5px; font-weight: 900; color: var(--navy); }
-    .dict-pt { font-size: 14.5px; font-weight: 700; color: var(--text); }
+    .dict-card+.dict-card {
+      margin-top: 10px;
+    }
+
+    .dict-en {
+      font-size: 16.5px;
+      font-weight: 900;
+      color: var(--navy);
+    }
+
+    .dict-pt {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
     .dict-note {
       font-size: 13px;
       font-weight: 600;
@@ -1286,7 +1385,10 @@
       transition: transform 0.1s;
     }
 
-    .mic-btn:active { transform: translateY(3px); border-bottom-width: 3px; }
+    .mic-btn:active {
+      transform: translateY(3px);
+      border-bottom-width: 3px;
+    }
 
     .mic-btn.recording {
       background: var(--red);
@@ -1296,9 +1398,17 @@
     }
 
     @keyframes pulseRing {
-      0% { box-shadow: 0 0 0 0 rgba(255, 75, 75, 0.5); }
-      70% { box-shadow: 0 0 0 18px rgba(255, 75, 75, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(255, 75, 75, 0); }
+      0% {
+        box-shadow: 0 0 0 0 rgba(255, 75, 75, 0.5);
+      }
+
+      70% {
+        box-shadow: 0 0 0 18px rgba(255, 75, 75, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(255, 75, 75, 0);
+      }
     }
 
     .diff-words {
@@ -1320,9 +1430,24 @@
       border-bottom: 3px solid transparent;
     }
 
-    .diff-ok { background: var(--green-soft); color: var(--green-text); border-color: #a9e577; }
-    .diff-miss { background: var(--red-soft); color: var(--red-text); border-color: #f5b3b3; }
-    .diff-extra { background: #e8eef5; color: var(--text-muted); text-decoration: line-through; font-size: 13.5px; }
+    .diff-ok {
+      background: var(--green-soft);
+      color: var(--green-text);
+      border-color: #a9e577;
+    }
+
+    .diff-miss {
+      background: var(--red-soft);
+      color: var(--red-text);
+      border-color: #f5b3b3;
+    }
+
+    .diff-extra {
+      background: #e8eef5;
+      color: var(--text-muted);
+      text-decoration: line-through;
+      font-size: 13.5px;
+    }
 
     /* Bottom Navigation estilo Duolingo */
     .bottom-nav {
@@ -1408,10 +1533,15 @@
       justify-content: center;
     }
 
-    .modal-backdrop.open { display: flex; }
+    .modal-backdrop.open {
+      display: flex;
+    }
 
     @media (min-width: 600px) {
-      .modal-backdrop { align-items: center; padding: 20px; }
+      .modal-backdrop {
+        align-items: center;
+        padding: 20px;
+      }
     }
 
     .modal-sheet {
@@ -1427,12 +1557,22 @@
     }
 
     @media (min-width: 600px) {
-      .modal-sheet { border-radius: 24px; padding: 22px; }
+      .modal-sheet {
+        border-radius: 24px;
+        padding: 22px;
+      }
     }
 
     @keyframes slideUp {
-      from { transform: translateY(28px); opacity: 0.7; }
-      to { transform: translateY(0); opacity: 1; }
+      from {
+        transform: translateY(28px);
+        opacity: 0.7;
+      }
+
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
     }
 
     .sheet-handle {
@@ -1443,7 +1583,11 @@
       margin: 0 auto 12px;
     }
 
-    @media (min-width: 600px) { .sheet-handle { display: none; } }
+    @media (min-width: 600px) {
+      .sheet-handle {
+        display: none;
+      }
+    }
 
     .modal-header {
       display: flex;
@@ -1484,16 +1628,61 @@
       color: #0b6e9e;
     }
 
-    .form-group { margin-bottom: 12px; }
-    .form-label { display: block; font-size: 13px; font-weight: 800; color: var(--navy); margin-bottom: 5px; }
-    .form-help { font-size: 12px; font-weight: 600; color: var(--text-muted); margin-top: 4px; }
-    .divider { height: 2px; background: var(--border); margin: 14px 0; border-radius: 2px; }
-    .row-between { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
-    .gap-8 { display: flex; gap: 8px; flex-wrap: wrap; }
-    .mt-8 { margin-top: 8px; }
-    .mt-12 { margin-top: 12px; }
-    .mb-12 { margin-bottom: 12px; }
-    .hidden { display: none !important; }
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+
+    .form-help {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .divider {
+      height: 2px;
+      background: var(--border);
+      margin: 14px 0;
+      border-radius: 2px;
+    }
+
+    .row-between {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .gap-8 {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .mt-8 {
+      margin-top: 8px;
+    }
+
+    .mt-12 {
+      margin-top: 12px;
+    }
+
+    .mb-12 {
+      margin-bottom: 12px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
 
     .notice {
       padding: 11px 13px;
@@ -1568,9 +1757,14 @@
       display: inline-block;
     }
 
-    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
   </style>
 </head>
+
 <body>
   <div class="app-shell">
     <!-- Top Header Gamificado -->
@@ -1580,12 +1774,13 @@
           <div class="mascot-badge" aria-hidden="true">
             <!-- Mascote Guarda-Chuva Amarelo (HIMYM) -->
             <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
-              <path d="M16 4C8.8 4 3.5 9.2 3.5 15.8h25C28.5 9.2 23.2 4 16 4Z" fill="#ffc800" stroke="#ffe57f" stroke-width="1.5"/>
-              <path d="M16 15.8v9a3 3 0 0 1-6 0" stroke="#ffe57f" stroke-width="2.5" stroke-linecap="round"/>
-              <circle cx="12" cy="11.5" r="1.4" fill="#14355a"/>
-              <circle cx="20" cy="11.5" r="1.4" fill="#14355a"/>
-              <path d="M13.5 13.4c1.2 1.2 3.8 1.2 5 0" stroke="#14355a" stroke-width="1.5" stroke-linecap="round"/>
-              <path d="M16 4V2.2" stroke="#ffe57f" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M16 4C8.8 4 3.5 9.2 3.5 15.8h25C28.5 9.2 23.2 4 16 4Z" fill="#ffc800" stroke="#ffe57f"
+                stroke-width="1.5" />
+              <path d="M16 15.8v9a3 3 0 0 1-6 0" stroke="#ffe57f" stroke-width="2.5" stroke-linecap="round" />
+              <circle cx="12" cy="11.5" r="1.4" fill="#14355a" />
+              <circle cx="20" cy="11.5" r="1.4" fill="#14355a" />
+              <path d="M13.5 13.4c1.2 1.2 3.8 1.2 5 0" stroke="#14355a" stroke-width="1.5" stroke-linecap="round" />
+              <path d="M16 4V2.2" stroke="#ffe57f" stroke-width="2.4" stroke-linecap="round" />
             </svg>
           </div>
           <div style="min-width:0;">
@@ -1596,17 +1791,26 @@
 
         <div class="gamify-bar">
           <div class="stat-pill stat-streak" title="Dias seguidos estudando">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#f97316"><path d="M12 2c1 3.5 4.5 5.5 4.5 10a4.5 4.5 0 0 1-9 0c0-1.5.6-3 1.4-4-.2 1.5.5 2.5 1.3 2.8-.2-3.4 1.3-6.2 1.8-8.8Z"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#f97316">
+              <path
+                d="M12 2c1 3.5 4.5 5.5 4.5 10a4.5 4.5 0 0 1-9 0c0-1.5.6-3 1.4-4-.2 1.5.5 2.5 1.3 2.8-.2-3.4 1.3-6.2 1.8-8.8Z" />
+            </svg>
             <span id="streakCount">1</span>
           </div>
           <div class="stat-pill stat-xp" title="Total de XP">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="#eab308"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="#eab308">
+              <polygon
+                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+            </svg>
             <span id="xpCount">0</span>
           </div>
           <button class="icon-btn" id="openSettingsBtn" title="Configurações e API" aria-label="Configurações">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
               <circle cx="12" cy="12" r="3"></circle>
-              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"></path>
+              <path
+                d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z">
+              </path>
             </svg>
           </button>
         </div>
@@ -1620,11 +1824,11 @@
         <div class="daily-goal-card">
           <div class="daily-goal-icon" aria-hidden="true">
             <svg width="30" height="30" viewBox="0 0 32 32" fill="none">
-              <path d="M16 4C8.8 4 3.5 9.2 3.5 15.8h25C28.5 9.2 23.2 4 16 4Z" fill="#ffc800"/>
-              <path d="M16 15.8v9a3 3 0 0 1-6 0" stroke="#ffe57f" stroke-width="2.5" stroke-linecap="round"/>
-              <circle cx="12" cy="11.5" r="1.4" fill="#14355a"/>
-              <circle cx="20" cy="11.5" r="1.4" fill="#14355a"/>
-              <path d="M13 13.4c1.5 1.4 4.5 1.4 6 0" stroke="#14355a" stroke-width="1.6" stroke-linecap="round"/>
+              <path d="M16 4C8.8 4 3.5 9.2 3.5 15.8h25C28.5 9.2 23.2 4 16 4Z" fill="#ffc800" />
+              <path d="M16 15.8v9a3 3 0 0 1-6 0" stroke="#ffe57f" stroke-width="2.5" stroke-linecap="round" />
+              <circle cx="12" cy="11.5" r="1.4" fill="#14355a" />
+              <circle cx="20" cy="11.5" r="1.4" fill="#14355a" />
+              <path d="M13 13.4c1.5 1.4 4.5 1.4 6 0" stroke="#14355a" stroke-width="1.6" stroke-linecap="round" />
             </svg>
           </div>
           <div class="daily-goal-body">
@@ -1649,13 +1853,16 @@
 
           <div class="library-banner" id="uploadDropZone">
             <div style="display:flex; align-items:center; gap:12px; margin-bottom:12px;">
-              <div style="width:46px; height:46px; border-radius:15px; background:var(--blue-soft); color:var(--blue-lip); display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <div
+                style="width:46px; height:46px; border-radius:15px; background:var(--blue-soft); color:var(--blue-lip); display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
                   <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
                 </svg>
               </div>
               <div>
-                <div style="font-weight:900; color:var(--navy); font-size:15.5px;">Biblioteca da pasta <code>srt/</code></div>
+                <div style="font-weight:900; color:var(--navy); font-size:15.5px;">Biblioteca da pasta <code>srt/</code>
+                </div>
                 <div style="font-size:12.5px; font-weight:600; color:var(--text-muted);" id="folderStatusText">
                   Importe a pasta <code>srt/</code> uma vez para carregar todas as temporadas.
                 </div>
@@ -1663,11 +1870,13 @@
             </div>
 
             <input type="file" id="srtFileInput" accept=".srt,.txt" multiple class="hidden" />
-            <input type="file" id="srtFolderInput" accept=".srt,.txt" webkitdirectory directory multiple class="hidden" />
+            <input type="file" id="srtFolderInput" accept=".srt,.txt" webkitdirectory directory multiple
+              class="hidden" />
 
             <div class="gap-8">
               <button class="btn btn-green btn-sm" id="syncFolderBtn">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                  stroke-linecap="round" stroke-linejoin="round">
                   <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
                   <polyline points="21 3 21 8 16 8"></polyline>
                 </svg>
@@ -1689,8 +1898,12 @@
             <button class="btn btn-outline btn-sm" id="backToLibraryBtn">← Episódios</button>
             <div style="display:flex; gap:6px; align-items:center;">
               <span class="badge badge-green" id="epReadBadge">0 lidas</span>
-              <button class="icon-btn hidden" id="deleteEpisodeBtn" style="width:36px; height:36px;" title="Excluir episódio">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="3 6 5 6 21 6"></polyline><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path></svg>
+              <button class="icon-btn hidden" id="deleteEpisodeBtn" style="width:36px; height:36px;"
+                title="Excluir episódio">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <polyline points="3 6 5 6 21 6"></polyline>
+                  <path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"></path>
+                </svg>
               </button>
             </div>
           </div>
@@ -1699,7 +1912,8 @@
             <div class="row-between">
               <div style="min-width:0;">
                 <span class="badge badge-blue" id="activeEpTag">S01E01</span>
-                <h2 style="font-size:20px; font-weight:900; color:var(--navy); margin-top:4px;" id="activeEpTitle">Pilot</h2>
+                <h2 style="font-size:20px; font-weight:900; color:var(--navy); margin-top:4px;" id="activeEpTitle">Pilot
+                </h2>
               </div>
               <button class="btn btn-blue btn-sm" id="jumpToQuizFromEpBtn">Ir ao Quiz →</button>
             </div>
@@ -1714,7 +1928,10 @@
 
           <div class="row-between mb-12" style="flex-wrap:nowrap;">
             <div class="search-wrap">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
               <input type="text" class="input" id="transcriptSearch" placeholder="Buscar fala ou palavra..." />
             </div>
             <button class="btn btn-outline btn-sm" id="toggleTimestampsBtn">Tempo</button>
@@ -1779,11 +1996,18 @@
 
         <div class="row-between mb-12" style="flex-wrap:nowrap;">
           <div class="search-wrap">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
             <input type="text" class="input" id="dictSearch" placeholder="Pesquisar palavra, tradução ou nota..." />
           </div>
           <button class="icon-btn" id="exportDictBtn" title="Exportar dicionário (.json)">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
           </button>
         </div>
 
@@ -1815,15 +2039,20 @@
         <div class="row-between mb-12" style="flex-wrap:nowrap;">
           <select class="select" id="speakSelect" style="flex:1; min-width:0;"></select>
           <button class="icon-btn" id="speakPrevBtn" title="Anterior">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
           </button>
           <button class="icon-btn" id="speakNextBtn" title="Próxima">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
           </button>
         </div>
 
         <div class="speak-bubble-card">
-          <div class="row-between" style="font-size:12px; font-weight:800; color:rgba(255,255,255,0.78); text-transform:uppercase;">
+          <div class="row-between"
+            style="font-size:12px; font-weight:800; color:rgba(255,255,255,0.78); text-transform:uppercase;">
             <span id="speakItemMeta">Fala #1</span>
             <span id="speakBestBadge" class="badge badge-gold hidden"></span>
           </div>
@@ -1831,7 +2060,10 @@
           <div class="speak-pt hidden" id="speakTargetPt"></div>
           <div class="gap-8">
             <button class="btn btn-blue btn-sm" id="speakListenBtn">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              </svg>
               Ouvir
             </button>
             <button class="btn btn-gold btn-sm" id="speakSlowBtn">Devagar (0.7×)</button>
@@ -1842,7 +2074,8 @@
         <div class="duo-card">
           <div class="mic-area">
             <button class="mic-btn" id="micRecordBtn" aria-label="Gravar pronúncia">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+                stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
                 <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
                 <line x1="12" y1="19" x2="12" y2="23"></line>
@@ -1850,7 +2083,8 @@
               </svg>
             </button>
             <div style="font-size:17px; font-weight:900; color:var(--navy);" id="micStatusTitle">Toque para falar</div>
-            <div style="font-size:13px; font-weight:600; color:var(--text-muted);" id="micStatusDesc">Pronuncie a frase em inglês. O resultado aparece logo após você parar.</div>
+            <div style="font-size:13px; font-weight:600; color:var(--text-muted);" id="micStatusDesc">Pronuncie a frase
+              em inglês. O resultado aparece logo após você parar.</div>
             <div id="speechSupportNotice" class="notice notice-warn hidden" style="text-align:left; width:100%;"></div>
           </div>
 
@@ -1858,7 +2092,8 @@
             <div class="divider"></div>
             <div class="row-between" style="margin-bottom:8px;">
               <div>
-                <div style="font-size:11.5px; font-weight:900; color:var(--text-muted); text-transform:uppercase;">Precisão</div>
+                <div style="font-size:11.5px; font-weight:900; color:var(--text-muted); text-transform:uppercase;">
+                  Precisão</div>
                 <div id="accuracyMessage" style="font-size:14.5px; font-weight:800; color:var(--navy);"></div>
               </div>
               <div id="accuracyPct" style="font-size:30px; font-weight:900;">0%</div>
@@ -1883,7 +2118,8 @@
               Sem microfone? Testar comparação digitando
             </summary>
             <div style="display:flex; gap:8px; margin-top:10px;">
-              <input type="text" class="input" id="manualSpeechInput" placeholder="Digite o que você falou em inglês..." />
+              <input type="text" class="input" id="manualSpeechInput"
+                placeholder="Digite o que você falou em inglês..." />
               <button class="btn btn-blue btn-sm" id="manualSpeechCompareBtn">Comparar</button>
             </div>
           </details>
@@ -1895,7 +2131,8 @@
     <nav class="bottom-nav" aria-label="Navegação principal">
       <div class="bottom-nav-inner">
         <button class="nav-item active" data-tab="episode">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+            stroke-linecap="round" stroke-linejoin="round">
             <rect x="2" y="4" width="20" height="16" rx="4"></rect>
             <line x1="6" y1="11" x2="18" y2="11"></line>
             <line x1="6" y1="15" x2="13" y2="15"></line>
@@ -1904,7 +2141,8 @@
         </button>
 
         <button class="nav-item" data-tab="quiz">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+            stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="9.5"></circle>
             <path d="M9.2 9.2a3 3 0 0 1 5.6 1c0 2-2.8 2.6-2.8 2.6"></path>
             <circle cx="12" cy="17" r="0.8" fill="currentColor"></circle>
@@ -1913,7 +2151,8 @@
         </button>
 
         <button class="nav-item" data-tab="vocab">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+            stroke-linecap="round" stroke-linejoin="round">
             <path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"></path>
             <path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"></path>
           </svg>
@@ -1921,7 +2160,8 @@
         </button>
 
         <button class="nav-item" data-tab="dictionary">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+            stroke-linecap="round" stroke-linejoin="round">
             <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
           </svg>
           <span class="nav-badge hidden" id="dictNavBadge">0</span>
@@ -1929,7 +2169,8 @@
         </button>
 
         <button class="nav-item" data-tab="speak">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"
+            stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"></path>
             <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
             <line x1="12" y1="19" x2="12" y2="22"></line>
@@ -1952,7 +2193,10 @@
           <h2 class="modal-title mt-8">Entenda a fala</h2>
         </div>
         <button class="icon-btn" data-close-modal="lineModal" aria-label="Fechar">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
         </button>
       </div>
 
@@ -1960,12 +2204,14 @@
 
       <div class="card-soft mt-12">
         <div class="row-between" style="margin-bottom:6px;">
-          <span style="font-size:11.5px; font-weight:900; color:var(--text-muted); text-transform:uppercase;">Português (BR)</span>
+          <span style="font-size:11.5px; font-weight:900; color:var(--text-muted); text-transform:uppercase;">Português
+            (BR)</span>
           <span id="lineTranslationSource" class="badge badge-navy" style="font-size:10.5px;"></span>
         </div>
         <div id="lineModalPt" style="font-size:15.5px; font-weight:700; color:var(--text);"></div>
         <div id="lineModalEditPtWrap" class="hidden mt-8">
-          <textarea class="textarea" id="lineModalEditPt" style="min-height:68px;" placeholder="Escreva ou ajuste a tradução..."></textarea>
+          <textarea class="textarea" id="lineModalEditPt" style="min-height:68px;"
+            placeholder="Escreva ou ajuste a tradução..."></textarea>
         </div>
       </div>
 
@@ -1981,7 +2227,8 @@
       </div>
 
       <div class="divider"></div>
-      <div style="font-size:12px; font-weight:800; color:var(--text-muted);">Toque em uma palavra para ouvir ou salvar:</div>
+      <div style="font-size:12px; font-weight:800; color:var(--text-muted);">Toque em uma palavra para ouvir ou salvar:
+      </div>
       <div class="clickable-words" id="lineModalWords"></div>
       <div id="selectedWordBox" class="card-soft mt-12 hidden">
         <div class="row-between">
@@ -2005,7 +2252,10 @@
       <div class="modal-header">
         <h2 class="modal-title" id="noteModalTitle">Nova nota</h2>
         <button class="icon-btn" data-close-modal="noteModal" aria-label="Fechar">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
         </button>
       </div>
       <form id="noteForm">
@@ -2038,7 +2288,8 @@
         </div>
         <div class="form-group">
           <label class="form-label" for="noteMemoInput">Anotação pessoal</label>
-          <textarea class="textarea" id="noteMemoInput" style="min-height:70px;" placeholder="Dica de uso, contexto ou cena..."></textarea>
+          <textarea class="textarea" id="noteMemoInput" style="min-height:70px;"
+            placeholder="Dica de uso, contexto ou cena..."></textarea>
         </div>
         <div class="gap-8" style="justify-content:flex-end;">
           <button type="button" class="btn btn-outline" data-close-modal="noteModal">Cancelar</button>
@@ -2055,18 +2306,25 @@
       <div class="modal-header">
         <div>
           <h2 class="modal-title">Gerar ou Importar Quiz</h2>
-          <p style="font-size:13px; font-weight:600; color:var(--text-muted);">Crie via IA, automaticamente das falas ou cole um JSON.</p>
+          <p style="font-size:13px; font-weight:600; color:var(--text-muted);">Crie via IA, automaticamente das falas ou
+            cole um JSON.</p>
         </div>
         <button class="icon-btn" data-close-modal="quizManagerModal" aria-label="Fechar">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
         </button>
       </div>
       <div class="gap-8 mb-12">
-        <button class="btn btn-navy btn-sm" id="generateQuizApiBtn" style="flex:1;">Gerar via IA (história completa)</button>
+        <button class="btn btn-navy btn-sm" id="generateQuizApiBtn" style="flex:1;">Gerar via IA (história
+          completa)</button>
         <button class="btn btn-blue btn-sm" id="generateQuizLocalBtn" style="flex:1;">Gerar mix local</button>
       </div>
       <div class="notice mb-12" style="font-size:12px; font-weight:700;">
-        Dica: para perguntas profundas sobre toda a trama de qualquer um dos seus episódios <code>.srt</code>, adicione uma chave <strong>Gemini</strong> (tem camada gratuita) ou <strong>OpenAI</strong> em Configurações e clique em <strong>Gerar via IA</strong>.
+        Dica: para perguntas profundas sobre toda a trama de qualquer um dos seus episódios <code>.srt</code>, adicione
+        uma chave <strong>Gemini</strong> (tem camada gratuita) ou <strong>OpenAI</strong> em Configurações e clique em
+        <strong>Gerar via IA</strong>.
       </div>
       <div id="quizGenStatus" class="notice hidden mb-12"></div>
       <div class="form-group">
@@ -2074,7 +2332,8 @@
           <label class="form-label" for="quizJsonTextarea" style="margin:0;">JSON de perguntas</label>
           <button class="btn btn-ghost btn-sm" id="fillSampleQuizJsonBtn">Ver modelo</button>
         </div>
-        <textarea class="textarea" id="quizJsonTextarea" style="min-height:150px; font-family:ui-monospace, monospace; font-size:12px;"></textarea>
+        <textarea class="textarea" id="quizJsonTextarea"
+          style="min-height:150px; font-family:ui-monospace, monospace; font-size:12px;"></textarea>
       </div>
       <div class="gap-8" style="justify-content:flex-end;">
         <button class="btn btn-outline btn-sm" id="resetQuizDefaultBtn">Restaurar</button>
@@ -2090,10 +2349,14 @@
       <div class="modal-header">
         <div>
           <h2 class="modal-title">Configurações</h2>
-          <p style="font-size:13px; font-weight:600; color:var(--text-muted);">Preferências salvas localmente no seu navegador.</p>
+          <p style="font-size:13px; font-weight:600; color:var(--text-muted);">Preferências salvas localmente no seu
+            navegador.</p>
         </div>
         <button class="icon-btn" data-close-modal="settingsModal" aria-label="Fechar">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
         </button>
       </div>
       <div class="form-group">
@@ -2150,7 +2413,8 @@
     const API_DEFAULTS = {
       provider: 'mymemory',
       geminiApiKey: '',
-      geminiModel: 'gemini-2.0-flash',
+      geminiModelTrans: 'gemini-3.5-flash-lite',
+      geminiModelQuiz: 'gemini-3.8-flash',
       openaiApiKey: '',
       openaiModel: 'gpt-4o-mini',
       ttsVoiceName: '',
@@ -2302,64 +2566,64 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
 
     // Stopwords / listas de dificuldade / expressões
     const STOPWORDS = new Set([
-      'the','and','is','am','are','was','were','be','been','being','to','of','in','for','on','with',
-      'at','by','from','as','an','a','it','its','this','that','these','those','i','you','he','she',
-      'we','they','me','him','her','us','them','my','your','his','our','their','mine','yours','hers',
-      'ours','theirs','do','does','did','doing','done','have','has','had','having','will','would',
-      'shall','should','can','could','may','might','must','not','no','nor','or','but','if','then',
-      'else','when','where','why','how','who','whom','whose','which','what','all','any','both','each',
-      'few','more','most','other','some','such','only','own','same','so','than','too','very','just',
-      'also','now','here','there','up','down','out','off','over','under','again','further','once',
-      'about','above','below','into','onto','until','while','after','before','between','during',
-      'through','without','within','against','because','since','though','although','even','still',
-      'oh','uh','um','yeah','yep','nope','okay','ok','hey','hi','hello','well','really','like','got',
-      'get','going','gonna','wanna','gotta','dont','didnt','doesnt','cant','couldnt','wont','wouldnt',
-      'isnt','arent','wasnt','werent','im','ive','ill','id','youre','youve','youll','youd','hes','shes',
-      'were','weve','theyre','theyve','theyll','thats','whats','whos','heres','theres','lets','one',
-      'two','three','four','five','yes','man','guy','guys','mr','mrs','ms','dr','right','know','mean',
-      'ted','barney','marshall','lily','robin','older'
+      'the', 'and', 'is', 'am', 'are', 'was', 'were', 'be', 'been', 'being', 'to', 'of', 'in', 'for', 'on', 'with',
+      'at', 'by', 'from', 'as', 'an', 'a', 'it', 'its', 'this', 'that', 'these', 'those', 'i', 'you', 'he', 'she',
+      'we', 'they', 'me', 'him', 'her', 'us', 'them', 'my', 'your', 'his', 'our', 'their', 'mine', 'yours', 'hers',
+      'ours', 'theirs', 'do', 'does', 'did', 'doing', 'done', 'have', 'has', 'had', 'having', 'will', 'would',
+      'shall', 'should', 'can', 'could', 'may', 'might', 'must', 'not', 'no', 'nor', 'or', 'but', 'if', 'then',
+      'else', 'when', 'where', 'why', 'how', 'who', 'whom', 'whose', 'which', 'what', 'all', 'any', 'both', 'each',
+      'few', 'more', 'most', 'other', 'some', 'such', 'only', 'own', 'same', 'so', 'than', 'too', 'very', 'just',
+      'also', 'now', 'here', 'there', 'up', 'down', 'out', 'off', 'over', 'under', 'again', 'further', 'once',
+      'about', 'above', 'below', 'into', 'onto', 'until', 'while', 'after', 'before', 'between', 'during',
+      'through', 'without', 'within', 'against', 'because', 'since', 'though', 'although', 'even', 'still',
+      'oh', 'uh', 'um', 'yeah', 'yep', 'nope', 'okay', 'ok', 'hey', 'hi', 'hello', 'well', 'really', 'like', 'got',
+      'get', 'going', 'gonna', 'wanna', 'gotta', 'dont', 'didnt', 'doesnt', 'cant', 'couldnt', 'wont', 'wouldnt',
+      'isnt', 'arent', 'wasnt', 'werent', 'im', 'ive', 'ill', 'id', 'youre', 'youve', 'youll', 'youd', 'hes', 'shes',
+      'were', 'weve', 'theyre', 'theyve', 'theyll', 'thats', 'whats', 'whos', 'heres', 'theres', 'lets', 'one',
+      'two', 'three', 'four', 'five', 'yes', 'man', 'guy', 'guys', 'mr', 'mrs', 'ms', 'dr', 'right', 'know', 'mean',
+      'ted', 'barney', 'marshall', 'lily', 'robin', 'older'
     ]);
 
     const EASY_WORDS = new Set([
-      'time','year','people','way','day','woman','child','kids','world','school','family','friend',
-      'home','water','room','mother','father','mom','dad','story','night','morning','today','tonight',
-      'tomorrow','friday','love','hate','want','need','think','see','look','come','make','take','give',
-      'find','tell','ask','feel','try','leave','call','keep','let','help','talk','play','run','move',
-      'live','meet','wait','say','said','felt','saw','met','told','made','went','came','good','new',
-      'first','last','long','great','little','old','big','bad','nice','cool','happy','sad','sorry',
-      'yellow','blue','red','green','black','white','pub','bar','drink','music','life','heart','stop',
-      'smile','funny','pretty','maybe','always','never','sometimes','awesome','every','everyone',
-      'someone','something','anything','nothing','everything','second','minute','hour','week','month',
-      'party','girl','boy','name','place','house','city','work','job','money','food','car','door',
-      'back','head','hand','eye','eyes','face','true','real','sure','easy','hard','late','early'
+      'time', 'year', 'people', 'way', 'day', 'woman', 'child', 'kids', 'world', 'school', 'family', 'friend',
+      'home', 'water', 'room', 'mother', 'father', 'mom', 'dad', 'story', 'night', 'morning', 'today', 'tonight',
+      'tomorrow', 'friday', 'love', 'hate', 'want', 'need', 'think', 'see', 'look', 'come', 'make', 'take', 'give',
+      'find', 'tell', 'ask', 'feel', 'try', 'leave', 'call', 'keep', 'let', 'help', 'talk', 'play', 'run', 'move',
+      'live', 'meet', 'wait', 'say', 'said', 'felt', 'saw', 'met', 'told', 'made', 'went', 'came', 'good', 'new',
+      'first', 'last', 'long', 'great', 'little', 'old', 'big', 'bad', 'nice', 'cool', 'happy', 'sad', 'sorry',
+      'yellow', 'blue', 'red', 'green', 'black', 'white', 'pub', 'bar', 'drink', 'music', 'life', 'heart', 'stop',
+      'smile', 'funny', 'pretty', 'maybe', 'always', 'never', 'sometimes', 'awesome', 'every', 'everyone',
+      'someone', 'something', 'anything', 'nothing', 'everything', 'second', 'minute', 'hour', 'week', 'month',
+      'party', 'girl', 'boy', 'name', 'place', 'house', 'city', 'work', 'job', 'money', 'food', 'car', 'door',
+      'back', 'head', 'hand', 'eye', 'eyes', 'face', 'true', 'real', 'sure', 'easy', 'hard', 'late', 'early'
     ]);
 
     const MEDIUM_WORDS = new Set([
-      'important','actually','finally','honestly','remember','forget','believe','happen','happened',
-      'expect','suggest','continue','follow','understand','promise','imagine','realize','decide',
-      'explain','describe','discover','notice','invite','accept','refuse','arrive','return','choose',
-      'prefer','enjoy','share','create','prepare','repeat','search','listen','answer','speak','watch',
-      'laugh','worry','guess','wonder','matter','trust','respect','chance','choice','couple','secret',
-      'future','memory','truth','dream','style','voice','sound','fault','habit','plan','rule','sign',
-      'luck','joke','trip','date','gift','ring','suit','umbrella','coffee','dinner','street','bridge',
-      'serious','special','simple','normal','common','famous','perfect','amazing','weird','strange',
-      'crazy','quiet','loud','empty','strong','smart','angry','excited','nervous','tired','lucky',
-      'single','married','engaged','favorite','possible','probably','definitely','especially','suddenly',
-      'already','instead','however','almost','nearly','enough','around','behind','staring','dating',
-      'buddy','french','horn','forever','relationship','apartment','wedding','awkward','totally'
+      'important', 'actually', 'finally', 'honestly', 'remember', 'forget', 'believe', 'happen', 'happened',
+      'expect', 'suggest', 'continue', 'follow', 'understand', 'promise', 'imagine', 'realize', 'decide',
+      'explain', 'describe', 'discover', 'notice', 'invite', 'accept', 'refuse', 'arrive', 'return', 'choose',
+      'prefer', 'enjoy', 'share', 'create', 'prepare', 'repeat', 'search', 'listen', 'answer', 'speak', 'watch',
+      'laugh', 'worry', 'guess', 'wonder', 'matter', 'trust', 'respect', 'chance', 'choice', 'couple', 'secret',
+      'future', 'memory', 'truth', 'dream', 'style', 'voice', 'sound', 'fault', 'habit', 'plan', 'rule', 'sign',
+      'luck', 'joke', 'trip', 'date', 'gift', 'ring', 'suit', 'umbrella', 'coffee', 'dinner', 'street', 'bridge',
+      'serious', 'special', 'simple', 'normal', 'common', 'famous', 'perfect', 'amazing', 'weird', 'strange',
+      'crazy', 'quiet', 'loud', 'empty', 'strong', 'smart', 'angry', 'excited', 'nervous', 'tired', 'lucky',
+      'single', 'married', 'engaged', 'favorite', 'possible', 'probably', 'definitely', 'especially', 'suddenly',
+      'already', 'instead', 'however', 'almost', 'nearly', 'enough', 'around', 'behind', 'staring', 'dating',
+      'buddy', 'french', 'horn', 'forever', 'relationship', 'apartment', 'wedding', 'awkward', 'totally'
     ]);
 
     const KNOWN_EXPRESSIONS = [
-      'suit up','wait for it','high five','have you met','hang out','hanging out','come on',
-      'hold on','wait a second','show up','showed up','get engaged','getting engaged','looking for',
-      'sorry to interrupt','right now','by the way','of course','no way','make sense','kind of',
-      'sort of','a lot of','out of','pick up','give up','wake up','grow up','find out','figure out',
-      'work out','turn out','break up','make up','end up','calm down','slow down','look like',
-      'sounds like','feel like','going to','need to','want to','have to','used to','supposed to',
-      'get out','get over','get along','go ahead','never mind','for sure','you know','i mean',
-      'at least','in fact','all right','my bad','big deal','so far','even though','yellow umbrella',
-      'blue french horn','purple giraffe','are you kidding','take care','good luck','pretty much',
-      'let me know','be careful','just in case','best friends','fall in love','ask out','run into'
+      'suit up', 'wait for it', 'high five', 'have you met', 'hang out', 'hanging out', 'come on',
+      'hold on', 'wait a second', 'show up', 'showed up', 'get engaged', 'getting engaged', 'looking for',
+      'sorry to interrupt', 'right now', 'by the way', 'of course', 'no way', 'make sense', 'kind of',
+      'sort of', 'a lot of', 'out of', 'pick up', 'give up', 'wake up', 'grow up', 'find out', 'figure out',
+      'work out', 'turn out', 'break up', 'make up', 'end up', 'calm down', 'slow down', 'look like',
+      'sounds like', 'feel like', 'going to', 'need to', 'want to', 'have to', 'used to', 'supposed to',
+      'get out', 'get over', 'get along', 'go ahead', 'never mind', 'for sure', 'you know', 'i mean',
+      'at least', 'in fact', 'all right', 'my bad', 'big deal', 'so far', 'even though', 'yellow umbrella',
+      'blue french horn', 'purple giraffe', 'are you kidding', 'take care', 'good luck', 'pretty much',
+      'let me know', 'be careful', 'just in case', 'best friends', 'fall in love', 'ask out', 'run into'
     ];
 
     const AVATAR_COLORS = ['#1cb0f6', '#58cc02', '#a855f7', '#f59e0b', '#ec4899', '#14355a', '#0ea5e9', '#10b981'];
@@ -2369,12 +2633,12 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
     // =========================================================================
     function openDB() {
       return new Promise((resolve, reject) => {
-        if (!('indexedDB' in window)) { reject(new Error('No IndexedDB')); return; }
+        if (!('indexedDB' in window)) {reject(new Error('No IndexedDB')); return;}
         const req = indexedDB.open(DB_NAME, DB_VERSION);
         req.onupgradeneeded = () => {
           const db = req.result;
           if (!db.objectStoreNames.contains('episodes')) {
-            db.createObjectStore('episodes', { keyPath: 'id' });
+            db.createObjectStore('episodes', {keyPath: 'id'});
           }
           if (!db.objectStoreNames.contains('handles')) {
             db.createObjectStore('handles');
@@ -2432,7 +2696,7 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
         const db = await openDB();
         const tx = db.transaction('handles', 'readwrite');
         tx.objectStore('handles').put(handle, 'srtDir');
-      } catch {}
+      } catch { }
     }
 
     async function dbGetHandle() {
@@ -2453,8 +2717,8 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
     // 3. ESTADO GLOBAL
     // =========================================================================
     const state = {
-      settings: loadJSON(STORAGE_KEYS.settings, { ...API_DEFAULTS }),
-      progress: loadJSON(STORAGE_KEYS.progress, { xp: 0, streak: 1, lastStudyDate: '', dailyXp: 0, dailyDate: '' }),
+      settings: loadJSON(STORAGE_KEYS.settings, {...API_DEFAULTS}),
+      progress: loadJSON(STORAGE_KEYS.progress, {xp: 0, streak: 1, lastStudyDate: '', dailyXp: 0, dailyDate: ''}),
       readLines: loadJSON(STORAGE_KEYS.readLines, {}),
       episodes: [],
       dirHandle: null,
@@ -2464,7 +2728,7 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
       visibleLinesLimit: LINES_PER_PAGE,
 
       dictionary: loadJSON(STORAGE_KEYS.dictionary, null),
-      translationCache: loadJSON(STORAGE_KEYS.translations, { ...SAMPLE_TRANSLATIONS }),
+      translationCache: loadJSON(STORAGE_KEYS.translations, {...SAMPLE_TRANSLATIONS}),
       quizzes: loadJSON(STORAGE_KEYS.quizzes, {}),
       speakScores: loadJSON(STORAGE_KEYS.speakScores, {}),
 
@@ -2484,7 +2748,7 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
 
       vocabMode: 'list',
       vocabLevel: 'easy',
-      vocabData: { easy: [], medium: [], hard: [], expr: [] },
+      vocabData: {easy: [], medium: [], hard: [], expr: []},
       fcIndex: 0,
       fcFlipped: false,
       vqIndex: 0,
@@ -2516,12 +2780,12 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
     // 4. UTILITÁRIOS + XP & OFENSIVA (STREAK)
     // =========================================================================
     function loadJSON(key, fallback) {
-      try { const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback; }
-      catch { return fallback; }
+      try {const raw = localStorage.getItem(key); return raw ? JSON.parse(raw) : fallback;}
+      catch {return fallback;}
     }
     function saveJSON(key, val) {
-      try { localStorage.setItem(key, JSON.stringify(val)); }
-      catch (e) { console.warn('localStorage cheio:', e); }
+      try {localStorage.setItem(key, JSON.stringify(val));}
+      catch (e) {console.warn('localStorage cheio:', e);}
     }
     function escapeHtml(s) {
       return String(s ?? '')
@@ -2530,11 +2794,11 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
     }
     function todayStr() {
       const d = new Date();
-      return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     }
     function yesterdayStr() {
       const d = new Date(Date.now() - 86400000);
-      return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
     }
 
     function addXP(amount, reason = '') {
@@ -2590,25 +2854,25 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
       }, duration);
     }
 
-    function openModal(id) { document.getElementById(id)?.classList.add('open'); }
-    function closeModal(id) { document.getElementById(id)?.classList.remove('open'); }
+    function openModal(id) {document.getElementById(id)?.classList.add('open');}
+    function closeModal(id) {document.getElementById(id)?.classList.remove('open');}
 
     function stripSpeakerPrefix(text) {
       const m = String(text ?? '').match(/^([A-Z][A-Z0-9\s.'-]{1,22}):\s+(.+)$/);
-      if (m) return { speaker: m[1].trim(), cleanText: m[2].trim() };
-      return { speaker: '', cleanText: String(text ?? '').trim() };
+      if (m) return {speaker: m[1].trim(), cleanText: m[2].trim()};
+      return {speaker: '', cleanText: String(text ?? '').trim()};
     }
 
     function avatarInfo(speaker, lineIndex) {
       if (!speaker) {
         const idx = lineIndex % AVATAR_COLORS.length;
-        return { initials: String(lineIndex), color: '#64748b' };
+        return {initials: String(lineIndex), color: '#64748b'};
       }
       const parts = speaker.split(/\s+/).filter(Boolean);
       const initials = parts.length >= 2 ? (parts[0][0] + parts[1][0]) : speaker.slice(0, 2);
       let hash = 0;
       for (const ch of speaker) hash = (hash * 31 + ch.charCodeAt(0)) >>> 0;
-      return { initials: initials.toUpperCase(), color: AVATAR_COLORS[hash % AVATAR_COLORS.length] };
+      return {initials: initials.toUpperCase(), color: AVATAR_COLORS[hash % AVATAR_COLORS.length]};
     }
 
     function parseEpisodeMetaFromFilename(filename) {
@@ -2617,13 +2881,13 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
       if (m) {
         const season = Number(m[1]);
         const episode = Number(m[2]);
-        const code = `S${String(season).padStart(2,'0')}E${String(episode).padStart(2,'0')}`;
+        const code = `S${String(season).padStart(2, '0')}E${String(episode).padStart(2, '0')}`;
         const after = base.slice(m.index + m[0].length).replace(/^[._\-\s]+/, '').replace(/[._]+/g, ' ').trim();
         const title = after || `Episódio ${episode}`;
-        return { id: `srt-${code}-${title.toLowerCase().replace(/[^a-z0-9]+/g,'-')}`, season, episode, code, title, fullTitle: `${code} · ${title}`, filename };
+        return {id: `srt-${code}-${title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, season, episode, code, title, fullTitle: `${code} · ${title}`, filename};
       }
       const clean = base.replace(/[._]+/g, ' ').trim() || 'Episódio';
-      return { id: `srt-${clean.toLowerCase().replace(/[^a-z0-9]+/g,'-')}`, season: 0, episode: 0, code: 'EXTRA', title: clean, fullTitle: clean, filename };
+      return {id: `srt-${clean.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`, season: 0, episode: 0, code: 'EXTRA', title: clean, fullTitle: clean, filename};
     }
 
     function sortEpisodes(list) {
@@ -2688,7 +2952,7 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
     // =========================================================================
     function decodeSubtitleBuffer(buffer) {
       try {
-        const utf8 = new TextDecoder('utf-8', { fatal: true }).decode(buffer);
+        const utf8 = new TextDecoder('utf-8', {fatal: true}).decode(buffer);
         return utf8;
       } catch {
         return new TextDecoder('windows-1252').decode(buffer);
@@ -2737,13 +3001,13 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
           for (const tl of textLines) {
             const turn = tl.replace(/^-\s*/, '').trim();
             if (turn && /[a-zA-Z]/.test(turn)) {
-              parsed.push({ index: parsed.length + 1, timestamp, text: turn });
+              parsed.push({index: parsed.length + 1, timestamp, text: turn});
             }
           }
         } else {
           const full = textLines.join(' ').replace(/^-\s*/, '').replace(/\s+/g, ' ').trim();
           if (full && /[a-zA-Z]/.test(full)) {
-            parsed.push({ index: parsed.length + 1, timestamp, text: full });
+            parsed.push({index: parsed.length + 1, timestamp, text: full});
           }
         }
       }
@@ -2800,9 +3064,9 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
     async function syncFromDirectoryHandle(handle, askPermission = true) {
       try {
         if (askPermission && handle.queryPermission) {
-          let perm = await handle.queryPermission({ mode: 'read' });
+          let perm = await handle.queryPermission({mode: 'read'});
           if (perm !== 'granted' && handle.requestPermission) {
-            perm = await handle.requestPermission({ mode: 'read' });
+            perm = await handle.requestPermission({mode: 'read'});
           }
           if (perm !== 'granted') return false;
         }
@@ -2827,7 +3091,7 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
       // Funciona automaticamente quando aberto via servidor HTTP (ex: Live Server)
       if (location.protocol === 'file:') return;
       try {
-        const res = await fetch('./srt/manifest.json', { cache: 'no-store' });
+        const res = await fetch('./srt/manifest.json', {cache: 'no-store'});
         if (!res.ok) return;
         const manifest = await res.json();
         if (!Array.isArray(manifest.files)) return;
@@ -2840,7 +3104,7 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
           const buf = await fileRes.arrayBuffer();
           const lines = parseSRT(decodeSubtitleBuffer(buf));
           if (!lines.length) continue;
-          const ep = { ...meta, lines, isSample: false, importedAt: new Date().toISOString() };
+          const ep = {...meta, lines, isSample: false, importedAt: new Date().toISOString()};
           await dbPutEpisode(ep);
           state.episodes.push(ep);
           loaded++;
@@ -2849,7 +3113,7 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
           state.episodes = sortEpisodes(state.episodes);
           showToast(`${loaded} episódio(s) carregado(s) automaticamente de srt/!`);
         }
-      } catch {}
+      } catch { }
     }
 
     function updateFolderStatus() {
@@ -2870,8 +3134,8 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
     // =========================================================================
     async function translateToPTBR(text, forceRefresh = false) {
       const clean = String(text ?? '').trim();
-      if (!clean) return { text: '', source: 'local' };
-      const { speaker, cleanText } = stripSpeakerPrefix(clean);
+      if (!clean) return {text: '', source: 'local'};
+      const {speaker, cleanText} = stripSpeakerPrefix(clean);
       const queryText = cleanText || clean;
 
       if (!forceRefresh) {
@@ -2881,21 +3145,21 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
           state.translationCache[queryText] ||
           state.translationCache[queryText.toLowerCase()];
         if (hit) {
-          return { text: (speaker && !hit.startsWith(`${speaker}:`)) ? `${speaker}: ${hit}` : hit, source: 'cache' };
+          return {text: (speaker && !hit.startsWith(`${speaker}:`)) ? `${speaker}: ${hit}` : hit, source: 'cache'};
         }
       }
 
-      const { provider, geminiApiKey, geminiModel, openaiApiKey, openaiModel } = state.settings;
+      const {provider, geminiApiKey, geminiModelTrans, openaiApiKey, openaiModel} = state.settings;
 
       if (provider === 'gemini' && geminiApiKey.trim()) {
         try {
-          const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(geminiModel || 'gemini-2.0-flash')}:generateContent?key=${encodeURIComponent(geminiApiKey.trim())}`;
+          const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(geminiModelTrans || 'gemini-3.5-flash-lite')}:generateContent?key=${encodeURIComponent(geminiApiKey.trim())}`;
           const res = await fetch(url, {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
+            headers: {'Content-Type': 'application/json'},
             body: JSON.stringify({
-              contents: [{ parts: [{ text: `Traduza a seguinte fala de série em inglês para português do Brasil natural. Responda APENAS com a tradução:\n${queryText}` }] }],
-              generationConfig: { temperature: 0.2 }
+              contents: [{parts: [{text: `Traduza a seguinte fala de série em inglês para português do Brasil natural. Responda APENAS com a tradução:\n${queryText}`}]}],
+              generationConfig: {temperature: 0.2}
             })
           });
           if (res.ok) {
@@ -2903,23 +3167,23 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
             if (tr) {
               const out = speaker ? `${speaker}: ${tr}` : tr;
               saveTranslationCache(clean, out);
-              return { text: out, source: 'Gemini' };
+              return {text: out, source: 'Gemini'};
             }
           }
-        } catch {}
+        } catch { }
       }
 
       if (provider === 'openai' && openaiApiKey.trim()) {
         try {
           const res = await fetch('https://api.openai.com/v1/chat/completions', {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${openaiApiKey.trim()}` },
+            headers: {'Content-Type': 'application/json', 'Authorization': `Bearer ${openaiApiKey.trim()}`},
             body: JSON.stringify({
               model: openaiModel || 'gpt-4o-mini',
               temperature: 0.2,
               messages: [
-                { role: 'system', content: 'Traduza falas em inglês para PT-BR natural. Apenas a tradução.' },
-                { role: 'user', content: queryText }
+                {role: 'system', content: 'Traduza falas em inglês para PT-BR natural. Apenas a tradução.'},
+                {role: 'user', content: queryText}
               ]
             })
           });
@@ -2928,10 +3192,10 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
             if (tr) {
               const out = speaker ? `${speaker}: ${tr}` : tr;
               saveTranslationCache(clean, out);
-              return { text: out, source: 'OpenAI' };
+              return {text: out, source: 'OpenAI'};
             }
           }
-        } catch {}
+        } catch { }
       }
 
       try {
@@ -2942,12 +3206,12 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
             const decoded = tr.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&');
             const out = speaker ? `${speaker}: ${decoded}` : decoded;
             saveTranslationCache(clean, out);
-            return { text: out, source: 'MyMemory' };
+            return {text: out, source: 'MyMemory'};
           }
         }
-      } catch {}
+      } catch { }
 
-      return { text: 'Sem conexão com a API agora. Use "Editar" para anotar sua tradução.', source: 'offline', failed: true };
+      return {text: 'Sem conexão com a API agora. Use "Editar" para anotar sua tradução.', source: 'offline', failed: true};
     }
 
     function saveTranslationCache(en, pt) {
@@ -2966,11 +3230,11 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
           cachedVoices.map(v => `<option value="${escapeHtml(v.name)}" ${state.settings.ttsVoiceName === v.name ? 'selected' : ''}>${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`).join('');
       }
     }
-    if ('speechSynthesis' in window) { loadVoices(); window.speechSynthesis.onvoiceschanged = loadVoices; }
+    if ('speechSynthesis' in window) {loadVoices(); window.speechSynthesis.onvoiceschanged = loadVoices;}
 
     function speakText(text, customRate = null) {
-      if (!('speechSynthesis' in window)) { showToast('Seu navegador não suporta TTS.'); return; }
-      const { cleanText } = stripSpeakerPrefix(text);
+      if (!('speechSynthesis' in window)) {showToast('Seu navegador não suporta TTS.'); return;}
+      const {cleanText} = stripSpeakerPrefix(text);
       const u = new SpeechSynthesisUtterance(cleanText || text);
       u.lang = 'en-US';
       u.rate = Number(customRate ?? state.settings.ttsRate ?? 0.88);
@@ -3008,10 +3272,10 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
       const freqMap = new Map(), exampleMap = new Map();
       const exprMap = new Map(), exprExMap = new Map();
       const allUnique = new Set();
-      if (!episode?.lines?.length) return { easy: [], medium: [], hard: [], expr: [], totalUnique: 0 };
+      if (!episode?.lines?.length) return {easy: [], medium: [], hard: [], expr: [], totalUnique: 0};
 
       for (const line of episode.lines) {
-        const { cleanText } = stripSpeakerPrefix(line.text);
+        const {cleanText} = stripSpeakerPrefix(line.text);
         const lower = cleanText.toLowerCase().replace(/[’‘]/g, "'");
         const tokens = lower.match(/[a-z]+(?:'[a-z]+)?/g) || [];
         for (const rt of tokens) {
@@ -3034,15 +3298,15 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
       const easy = [], medium = [], hard = [];
       for (const [term, count] of freqMap.entries()) {
         const level = classifyDifficulty(term);
-        const obj = { term, count, level, example: exampleMap.get(term) || '', type: 'word' };
+        const obj = {term, count, level, example: exampleMap.get(term) || '', type: 'word'};
         if (level === 'easy') easy.push(obj);
         else if (level === 'medium') medium.push(obj);
         else hard.push(obj);
       }
       const sortFn = (a, b) => b.count - a.count || a.term.localeCompare(b.term);
       easy.sort(sortFn); medium.sort(sortFn); hard.sort(sortFn);
-      const expr = [...exprMap.entries()].map(([term, count]) => ({ term, count, level: 'expr', example: exprExMap.get(term) || '', type: 'expression' })).sort(sortFn);
-      return { easy, medium, hard, expr, totalUnique: allUnique.size };
+      const expr = [...exprMap.entries()].map(([term, count]) => ({term, count, level: 'expr', example: exprExMap.get(term) || '', type: 'expression'})).sort(sortFn);
+      return {easy, medium, hard, expr, totalUnique: allUnique.size};
     }
 
     // Quizzes ricos curados (história, contexto, expressões e listening)
@@ -3235,12 +3499,12 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
 
     function getQuizKindMeta(q) {
       if (q.kind === 'listening' || /_{2,}/.test(q.question || '')) {
-        return { label: 'Listening · Complete', cls: 'badge-blue' };
+        return {label: 'Listening · Complete', cls: 'badge-blue'};
       }
-      if (q.kind === 'dialogue') return { label: 'Contexto do Diálogo', cls: 'badge-purple' };
-      if (q.kind === 'expression') return { label: 'Expressão', cls: 'badge-gold' };
-      if (q.kind === 'speaker') return { label: 'Quem disse?', cls: 'badge-green' };
-      return { label: 'Compreensão', cls: 'badge-navy' };
+      if (q.kind === 'dialogue') return {label: 'Contexto do Diálogo', cls: 'badge-purple'};
+      if (q.kind === 'expression') return {label: 'Expressão', cls: 'badge-gold'};
+      if (q.kind === 'speaker') return {label: 'Quem disse?', cls: 'badge-green'};
+      return {label: 'Compreensão', cls: 'badge-navy'};
     }
 
     function generateLocalQuiz(episode) {
@@ -3267,7 +3531,7 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
         const a = stripSpeakerPrefix(lines[i].text).cleanText;
         const b = stripSpeakerPrefix(lines[i + 1].text).cleanText;
         if (a.length >= 24 && a.length <= 105 && b.length >= 16 && b.length <= 85 && (a.endsWith('?') || a.endsWith('!'))) {
-          dialoguePairs.push({ i, a, b });
+          dialoguePairs.push({i, a, b});
         }
       }
       const cleanPoolB = lines
@@ -3298,10 +3562,10 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
       const speakersSet = new Set();
       const speakerLines = [];
       for (let i = 0; i < lines.length; i++) {
-        const { speaker, cleanText } = stripSpeakerPrefix(lines[i].text);
+        const {speaker, cleanText} = stripSpeakerPrefix(lines[i].text);
         if (speaker && cleanText.length >= 26 && cleanText.length <= 110 && !usedIdx.has(i)) {
           speakersSet.add(speaker);
-          speakerLines.push({ i, speaker, cleanText });
+          speakerLines.push({i, speaker, cleanText});
         }
       }
       const speakers = [...speakersSet];
@@ -3374,7 +3638,7 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
     }
 
     async function generateQuizViaAPI(episode) {
-      const { provider, geminiApiKey, geminiModel, openaiApiKey, openaiModel } = state.settings;
+      const {provider, geminiApiKey, geminiModelQuiz, openaiApiKey, openaiModel} = state.settings;
       // Amostra o episódio INTEIRO (início, meio e fim) até ~14.000 caracteres
       const maxChars = 14000;
       const allLines = episode.lines.map(l => `${l.index}. ${l.text}`);
@@ -3384,40 +3648,78 @@ TED: And kids, sometimes you don't need a yellow umbrella to know destiny just s
         sampledText = allLines.filter((_, i) => i % step === 0).join('\n').slice(0, maxChars);
       }
 
-      const prompt = `Você é professor de inglês criando um quiz divertido e variado sobre um episódio completo de "How I Met Your Mother" (${episode.fullTitle || episode.title}).
-Com base na transcrição (do início ao fim), crie EXATAMENTE 8 perguntas em inglês:
-- 5 perguntas sobre ACONTECIMENTOS, MOTIVAÇÕES, PIADAS e CONTEXTO do episódio (kind: "context")
-- 1 pergunta sobre uma EXPRESSÃO/IDIOMA usado na cena (kind: "expression")
-- 2 perguntas de LISTENING com lacuna "______" (kind: "listening"), onde "audioText" DEVE conter a frase original COMPLETA com a palavra certa (sem underscores!)
+      const prompt = `Você é um professor de inglês especialista e criador de quizzes para o aplicativo "HIMYM English Studio", que ensina inglês para falantes de português brasileiro utilizando legendas de séries de TV (arquivos .srt).
 
-Retorne SOMENTE um array JSON válido (sem markdown, sem \`\`\`json):
-[
-  {
-    "kind": "context",
-    "question": "Pergunta em inglês",
-    "questionPt": "Tradução em PT-BR",
-    "audioText": "Texto limpo para TTS ler (se for lacuna, frase COMPLETA com a resposta correta)",
-    "options": ["Opção A", "Opção B", "Opção C", "Opção D"],
-    "answer": 0,
-    "explanation": "Explicação curta em PT-BR citando o que aconteceu na cena."
+Analise o conteúdo da legenda .srt fornecida e crie EXATAMENTE {10} questões de múltipla escolha, únicas e envolventes, adequadas ao(s) nível(is) do CEFR: {A2 a C1}.
+
+### FORMATO DE SAÍDA
+Retorne APENAS um array JSON válido (sem blocos de código markdown, sem texto introdutório, sem comentários). Cada objeto no array deve seguir exatamente este esquema:
+
+- Para questões do tipo "context" (contexto) e "expression" (expressão):
+{
+"kind": "context" | "expressão",
+"question": "Pergunta clara, escrita em inglês natural",
+"questionPt": "Tradução/adaptação natural da pergunta para o português brasileiro",
+"options": ["Opção A", "Opção B", "Opção C", "Opção D"],
+"answer": 0, // índice numérico (0, 1, 2 ou 3) correspondente à opção correta
+"explanation": "Explicação breve e clara em português brasileiro, citando ou fazendo referência à fala do episódio"
+}
+
+- Para questões de "listening" (incluir "audioText"):
+{
+"kind": "listening",
+"question": "Ouça e complete a fala: \"... ______ ...\"",
+"questionPt": "Ouça e complete a fala...",
+"audioText": "Fala exata, conforme aparece na legenda (sem a lacuna)",
+"options": ["palavra/frase 1", "palavra/frase 2", "palavra/frase 3", "palavra/frase 4"],
+"answer": 0, // índice numérico (0, 1, 2 ou 3)
+"explanation": "Explicação breve em português brasileiro sobre a fala ou expressão"
+Exemplo:{
+    "kind": "listening",
+    "question": "Listen and complete Ted's line: \"Maybe it's time to start forming some second ______.\"",
+    "questionPt": "Ouça e complete a fala de Ted sobre mudar de opinião.",
+    "audioText": "Maybe it's time to start forming some second impressions.",
+    "options": [
+      "opinions",
+      "impressions",
+      "decisions",
+      "questions"
+    ],
+    "answer": 1,
+    "explanation": "Depois de voltar a gostar da camisa antiga e de bourbon, Ted diz que talvez seja altura de criar 'second impressions' (segundas impressões)."
   }
-]
+
+}
+
+### DISTRIBUIÇÃO DAS QUESTÕES E REGRAS
+1. Combine os três tipos de questão de forma equilibrada: aproximadamente 40% de "contexto" (compreensão do enredo, inferência, intenção dos personagens ou gramática aplicada), 40% de "expressão" (expressões idiomáticas, *phrasal verbs*, gírias e vocabulário contextual) e 20% de "listening" (completar lacunas em falas naturais e marcantes).
+2. Baseie todas as perguntas, citações e o campo "audioText" estritamente no arquivo .srt fornecido. Não invente fatos ou falas.
+3. Elabore 4 opções que sejam plausíveis, concisas e de extensão/estrutura gramatical semelhantes. Varie o índice da resposta correta (0, 1, 2, 3) de forma aleatória entre as questões, para que a resposta certa não esteja sempre na mesma posição.
+4. Utilize um português brasileiro (pt-BR) natural e acessível nos campos "questionPt" e "explanation". 5. Evite repetir exatamente as mesmas frases ou expressões em perguntas diferentes. Caso uma lista de perguntas ou expressões utilizadas anteriormente seja fornecida abaixo, NÃO as repita.
+
+### ENTRADA
+Utilizadas anteriormente (evite repetir): {avoidList}
+
+Legenda (.srt):
+"""
+{srtContent}
+"""
 
 Transcrição:
 ${sampledText}`;
 
       if (provider === 'gemini' && geminiApiKey.trim()) {
-        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(geminiModel || 'gemini-2.0-flash')}:generateContent?key=${encodeURIComponent(geminiApiKey.trim())}`, {
-          method: 'POST', headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { temperature: 0.45 } })
+        const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(geminiModelQuiz || 'gemini-3.8-flash')}:generateContent?key=${encodeURIComponent(geminiApiKey.trim())}`, {
+          method: 'POST', headers: {'Content-Type': 'application/json'},
+          body: JSON.stringify({contents: [{parts: [{text: prompt}]}], generationConfig: {temperature: 0.45}})
         });
         if (!res.ok) throw new Error(`Erro Gemini (${res.status}).`);
         return extractJSONArray((await res.json())?.candidates?.[0]?.content?.parts?.[0]?.text || '');
       }
       if (provider === 'openai' && openaiApiKey.trim()) {
         const res = await fetch('https://api.openai.com/v1/chat/completions', {
-          method: 'POST', headers: { 'Content-Type': 'application/json', 'Authorization': `Bearer ${openaiApiKey.trim()}` },
-          body: JSON.stringify({ model: openaiModel || 'gpt-4o-mini', temperature: 0.45, messages: [{ role: 'user', content: prompt }] })
+          method: 'POST', headers: {'Content-Type': 'application/json', 'Authorization': `Bearer ${openaiApiKey.trim()}`},
+          body: JSON.stringify({model: openaiModel || 'gpt-4o-mini', temperature: 0.45, messages: [{role: 'user', content: prompt}]})
         });
         if (!res.ok) throw new Error(`Erro OpenAI (${res.status}).`);
         return extractJSONArray((await res.json())?.choices?.[0]?.message?.content || '');
@@ -3441,20 +3743,20 @@ ${sampledText}`;
     function compareSentences(target, spoken) {
       const tw = normalizeForCompare(target).split(' ').filter(Boolean);
       const sw = normalizeForCompare(spoken).split(' ').filter(Boolean);
-      if (!tw.length) return { percent: 0, tokens: [] };
+      if (!tw.length) return {percent: 0, tokens: []};
       const m = tw.length, n = sw.length;
-      const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+      const dp = Array.from({length: m + 1}, () => new Array(n + 1).fill(0));
       for (let i = 1; i <= m; i++)
         for (let j = 1; j <= n; j++)
-          dp[i][j] = tw[i-1] === sw[j-1] ? dp[i-1][j-1] + 1 : Math.max(dp[i-1][j], dp[i][j-1]);
+          dp[i][j] = tw[i - 1] === sw[j - 1] ? dp[i - 1][j - 1] + 1 : Math.max(dp[i - 1][j], dp[i][j - 1]);
       const tokens = []; let i = m, j = n, matches = 0;
       while (i > 0 || j > 0) {
-        if (i > 0 && j > 0 && tw[i-1] === sw[j-1]) { tokens.push({ word: tw[i-1], status: 'ok' }); matches++; i--; j--; }
-        else if (j > 0 && (i === 0 || dp[i][j-1] >= dp[i-1][j])) { tokens.push({ word: sw[j-1], status: 'extra' }); j--; }
-        else { tokens.push({ word: tw[i-1], status: 'miss' }); i--; }
+        if (i > 0 && j > 0 && tw[i - 1] === sw[j - 1]) {tokens.push({word: tw[i - 1], status: 'ok'}); matches++; i--; j--;}
+        else if (j > 0 && (i === 0 || dp[i][j - 1] >= dp[i - 1][j])) {tokens.push({word: sw[j - 1], status: 'extra'}); j--;}
+        else {tokens.push({word: tw[i - 1], status: 'miss'}); i--;}
       }
       tokens.reverse();
-      return { percent: Math.round((matches / m) * 100), tokens };
+      return {percent: Math.round((matches / m) * 100), tokens};
     }
 
     // =========================================================================
@@ -3487,7 +3789,7 @@ ${sampledText}`;
       document.getElementById(`tab-${tab}`)?.classList.add('active');
       document.querySelectorAll('.nav-item').forEach(btn => btn.classList.toggle('active', btn.dataset.tab === tab));
       if (tab === 'speak') renderSpeakTab();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      window.scrollTo({top: 0, behavior: 'smooth'});
     }
 
     // ---------- ABA 1: EPISÓDIO ----------
@@ -3536,13 +3838,13 @@ ${sampledText}`;
         </div>
         <div class="episode-grid">
           ${eps.map(ep => {
-            const readCount = getReadSet(ep.id).size;
-            const total = ep.lines.length || 1;
-            const pct = Math.min(100, Math.round((readCount / total) * 100));
-            const isActive = ep.id === state.activeEpisodeId;
-            const circleCls = ep.isSample ? 'demo' : (pct >= 80 ? 'done' : '');
-            const circleTxt = ep.isSample ? '★' : (ep.episode ? `E${String(ep.episode).padStart(2,'0')}` : 'EP');
-            return `
+        const readCount = getReadSet(ep.id).size;
+        const total = ep.lines.length || 1;
+        const pct = Math.min(100, Math.round((readCount / total) * 100));
+        const isActive = ep.id === state.activeEpisodeId;
+        const circleCls = ep.isSample ? 'demo' : (pct >= 80 ? 'done' : '');
+        const circleTxt = ep.isSample ? '★' : (ep.episode ? `E${String(ep.episode).padStart(2, '0')}` : 'EP');
+        return `
               <button class="ep-card ${isActive ? 'active-ep' : ''}" data-open-ep="${escapeHtml(ep.id)}">
                 <div class="ep-card-top">
                   <div class="ep-circle ${circleCls}">${circleTxt}</div>
@@ -3560,7 +3862,7 @@ ${sampledText}`;
                 </div>
               </button>
             `;
-          }).join('')}
+      }).join('')}
         </div>
       `).join('');
 
@@ -3603,7 +3905,7 @@ ${sampledText}`;
         listEl.innerHTML = `<div class="duo-card empty-state"><h3>Nenhuma fala encontrada</h3><p>Tente buscar outra palavra.</p></div>`;
       } else {
         listEl.innerHTML = toShow.map(line => {
-          const { speaker, cleanText } = stripSpeakerPrefix(line.text);
+          const {speaker, cleanText} = stripSpeakerPrefix(line.text);
           const av = avatarInfo(speaker, line.index);
           const isRead = readSet.has(line.index);
           const saved = isSavedInDictionary(line.text);
@@ -3612,9 +3914,9 @@ ${sampledText}`;
 
           const wordsHtml = isExpanded
             ? cleanText.split(/\s+/).map(w => {
-                const bare = w.replace(/^[^a-zA-Z]+|[^a-zA-Z']+$/g, '');
-                return bare ? `<button type="button" class="word-chip" data-inline-word="${escapeHtml(bare)}" data-idx="${line.index}">${escapeHtml(bare)}</button>` : '';
-              }).join('')
+              const bare = w.replace(/^[^a-zA-Z]+|[^a-zA-Z']+$/g, '');
+              return bare ? `<button type="button" class="word-chip" data-inline-word="${escapeHtml(bare)}" data-idx="${line.index}">${escapeHtml(bare)}</button>` : '';
+            }).join('')
             : '';
 
           return `
@@ -3644,9 +3946,9 @@ ${sampledText}`;
                       <span class="badge badge-navy" style="font-size:10px; padding:2px 8px;">${exp.loading ? '...' : escapeHtml(exp.source === 'cache' ? 'Instantâneo' : (exp.source || 'Local'))}</span>
                     </div>
                     ${exp.editing
-                      ? `<textarea class="textarea" data-edit-input="${line.index}" style="min-height:66px; background:#fff;">${escapeHtml(exp.editDraft ?? (exp.failed ? '' : exp.pt || ''))}</textarea>`
-                      : `<div class="inline-tr-text">${exp.loading ? `<span class="spinner"></span> <span style="margin-left:6px; font-weight:700; color:var(--text-muted);">Traduzindo...</span>` : escapeHtml(exp.pt || '')}</div>`
-                    }
+                ? `<textarea class="textarea" data-edit-input="${line.index}" style="min-height:66px; background:#fff;">${escapeHtml(exp.editDraft ?? (exp.failed ? '' : exp.pt || ''))}</textarea>`
+                : `<div class="inline-tr-text">${exp.loading ? `<span class="spinner"></span> <span style="margin-left:6px; font-weight:700; color:var(--text-muted);">Traduzindo...</span>` : escapeHtml(exp.pt || '')}</div>`
+              }
                   </div>
 
                   <div class="gap-8">
@@ -3702,7 +4004,7 @@ ${sampledText}`;
             const line = ep.lines.find(l => l.index === idx);
             if (!line) return;
             const exp = state.expandedLines[idx];
-            const { cleanText } = stripSpeakerPrefix(line.text);
+            const {cleanText} = stripSpeakerPrefix(line.text);
             const pt = (exp && !exp.failed && exp.pt)
               || state.translationCache[line.text]
               || state.translationCache[cleanText]
@@ -3736,7 +4038,7 @@ ${sampledText}`;
             const idx = Number(btn.dataset.iretranslate);
             const line = ep.lines.find(l => l.index === idx);
             if (!line) return;
-            state.expandedLines[idx] = { ...(state.expandedLines[idx] || {}), loading: true, editing: false };
+            state.expandedLines[idx] = {...(state.expandedLines[idx] || {}), loading: true, editing: false};
             renderTranscriptView();
             const res = await translateToPTBR(line.text, true);
             if (state.expandedLines[idx]) {
@@ -3884,7 +4186,7 @@ ${sampledText}`;
       document.getElementById('selectedWordBox').classList.add('hidden');
       updateSaveBtnUI(document.getElementById('lineModalSaveBtn'), isSavedInDictionary(line.text));
 
-      const { cleanText } = stripSpeakerPrefix(line.text);
+      const {cleanText} = stripSpeakerPrefix(line.text);
       const ww = document.getElementById('lineModalWords');
       ww.innerHTML = cleanText.split(/\s+/).map(w => {
         const bare = w.replace(/^[^a-zA-Z]+|[^a-zA-Z']+$/g, '');
@@ -3997,16 +4299,16 @@ ${sampledText}`;
 
         <div class="options-grid">
           ${q.options.map((opt, idx) => {
-            let cls = 'option-btn';
-            if (state.quizAnswered) {
-              if (idx === q.answer) cls += ' correct';
-              else if (idx === state.quizSelectedOption) cls += ' wrong';
-            }
-            return `<button class="${cls}" data-opt="${idx}" ${state.quizAnswered ? 'disabled' : ''}>
+        let cls = 'option-btn';
+        if (state.quizAnswered) {
+          if (idx === q.answer) cls += ' correct';
+          else if (idx === state.quizSelectedOption) cls += ' wrong';
+        }
+        return `<button class="${cls}" data-opt="${idx}" ${state.quizAnswered ? 'disabled' : ''}>
               <span class="option-letter">${letters[idx]}</span>
               <span>${escapeHtml(opt)}</span>
             </button>`;
-          }).join('')}
+      }).join('')}
         </div>
 
         ${state.quizAnswered ? `
@@ -4059,14 +4361,14 @@ ${sampledText}`;
 
     // ---------- ABA 3: VOCABULÁRIO ----------
     function renderVocabTab() {
-      const { easy, medium, hard, expr } = state.vocabData;
+      const {easy, medium, hard, expr} = state.vocabData;
       document.getElementById('countEasy').textContent = easy.length;
       document.getElementById('countMedium').textContent = medium.length;
       document.getElementById('countHard').textContent = hard.length;
       document.getElementById('countExpr').textContent = expr.length;
 
       document.querySelectorAll('[data-vocab-mode]').forEach(b => b.classList.toggle('active', b.dataset.vocabMode === state.vocabMode));
-      const activeClass = { easy: 'active-green', medium: 'active-gold', hard: 'active-red', expr: 'active-purple' };
+      const activeClass = {easy: 'active-green', medium: 'active-gold', hard: 'active-red', expr: 'active-purple'};
       document.querySelectorAll('[data-level]').forEach(b => {
         b.className = 'pill';
         if (b.dataset.level === state.vocabLevel) b.classList.add(activeClass[state.vocabLevel]);
@@ -4080,8 +4382,8 @@ ${sampledText}`;
       }
 
       if (state.vocabMode === 'list') {
-        const badgeCls = { easy: 'badge-green', medium: 'badge-gold', hard: 'badge-red', expr: 'badge-purple' };
-        const badgeTxt = { easy: 'Fácil', medium: 'Médio', hard: 'Difícil', expr: 'Expressão' };
+        const badgeCls = {easy: 'badge-green', medium: 'badge-gold', hard: 'badge-red', expr: 'badge-purple'};
+        const badgeTxt = {easy: 'Fácil', medium: 'Médio', hard: 'Difícil', expr: 'Expressão'};
         container.innerHTML = `<div class="vocab-list">${items.slice(0, 48).map(item => {
           const pt = state.translationCache[item.term] || state.translationCache[item.term.toLowerCase()];
           const saved = isSavedInDictionary(item.term);
@@ -4117,8 +4419,8 @@ ${sampledText}`;
         container.querySelectorAll('[data-vsave]').forEach(b => b.addEventListener('click', async () => {
           const term = b.dataset.vsave;
           let pt = state.translationCache[term] || '';
-          if (!pt) { const r = await translateToPTBR(term, false); if (!r.failed) pt = r.text; }
-          toggleSaveDictionaryItem({ en: term, pt, type: b.dataset.vtype, episode: getActiveEpisode()?.fullTitle || '', note: b.dataset.vex ? `Exemplo: "${b.dataset.vex}"` : '' });
+          if (!pt) {const r = await translateToPTBR(term, false); if (!r.failed) pt = r.text;}
+          toggleSaveDictionaryItem({en: term, pt, type: b.dataset.vtype, episode: getActiveEpisode()?.fullTitle || '', note: b.dataset.vex ? `Exemplo: "${b.dataset.vex}"` : ''});
           renderVocabTab();
         }));
       } else if (state.vocabMode === 'flashcards') {
@@ -4133,8 +4435,8 @@ ${sampledText}`;
           </div>
           <div class="flashcard ${state.fcFlipped ? 'flipped' : ''}" id="fcCard">
             ${!state.fcFlipped
-              ? `<div class="fc-word">${escapeHtml(item.term)}</div>${item.example ? `<div class="fc-sub">"${escapeHtml(item.example)}"</div>` : ''}<div class="fc-hint">Toque para revelar a tradução</div>`
-              : `<div class="fc-word" style="font-size:26px;">${pt ? escapeHtml(pt) : 'Buscando...'}</div><div class="fc-sub">${escapeHtml(item.term)}</div><div class="fc-hint">Toque para voltar</div>`}
+            ? `<div class="fc-word">${escapeHtml(item.term)}</div>${item.example ? `<div class="fc-sub">"${escapeHtml(item.example)}"</div>` : ''}<div class="fc-hint">Toque para revelar a tradução</div>`
+            : `<div class="fc-word" style="font-size:26px;">${pt ? escapeHtml(pt) : 'Buscando...'}</div><div class="fc-sub">${escapeHtml(item.term)}</div><div class="fc-hint">Toque para voltar</div>`}
           </div>
           <div class="row-between">
             <button class="btn btn-outline btn-sm" id="fcPrevBtn">← Anterior</button>
@@ -4149,15 +4451,15 @@ ${sampledText}`;
           state.fcFlipped = !state.fcFlipped;
           if (state.fcFlipped) addXP(3, 'Flashcard');
           renderVocabTab();
-          if (state.fcFlipped && !pt) { const r = await translateToPTBR(item.term, false); if (!r.failed) renderVocabTab(); }
+          if (state.fcFlipped && !pt) {const r = await translateToPTBR(item.term, false); if (!r.failed) renderVocabTab();}
         });
-        document.getElementById('fcPrevBtn').addEventListener('click', () => { state.fcIndex = (state.fcIndex - 1 + items.length) % items.length; state.fcFlipped = false; renderVocabTab(); });
-        document.getElementById('fcNextBtn').addEventListener('click', () => { state.fcIndex = (state.fcIndex + 1) % items.length; state.fcFlipped = false; renderVocabTab(); });
+        document.getElementById('fcPrevBtn').addEventListener('click', () => {state.fcIndex = (state.fcIndex - 1 + items.length) % items.length; state.fcFlipped = false; renderVocabTab();});
+        document.getElementById('fcNextBtn').addEventListener('click', () => {state.fcIndex = (state.fcIndex + 1) % items.length; state.fcFlipped = false; renderVocabTab();});
         document.getElementById('fcListenBtn').addEventListener('click', () => speakText(item.term));
         document.getElementById('fcSaveBtn').addEventListener('click', async () => {
           let tr = state.translationCache[item.term] || '';
-          if (!tr) { const r = await translateToPTBR(item.term, false); if (!r.failed) tr = r.text; }
-          toggleSaveDictionaryItem({ en: item.term, pt: tr, type: item.type, episode: getActiveEpisode()?.fullTitle || '', note: item.example ? `Exemplo: "${item.example}"` : '' });
+          if (!tr) {const r = await translateToPTBR(item.term, false); if (!r.failed) tr = r.text;}
+          toggleSaveDictionaryItem({en: item.term, pt: tr, type: item.type, episode: getActiveEpisode()?.fullTitle || '', note: item.example ? `Exemplo: "${item.example}"` : ''});
           renderVocabTab();
         });
       } else {
@@ -4174,16 +4476,16 @@ ${sampledText}`;
           const dist = all.filter(p => p.term !== item.term).sort(() => Math.random() - 0.5).slice(0, 3).map(p => p.term);
           const options = [item.term, ...dist].sort(() => Math.random() - 0.5);
           const re = new RegExp(`\\b${item.term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
-          return { item, masked: item.example ? item.example.replace(re, '______') : '', options, answer: options.indexOf(item.term) };
+          return {item, masked: item.example ? item.example.replace(re, '______') : '', options, answer: options.indexOf(item.term)};
         }).filter(q => q.options.length === 4);
         state.vqIndex = 0; state.vqScore = 0; state.vqAnswered = false;
       }
 
-      if (!state.vqQuestions.length) { container.innerHTML = `<div class="duo-card empty-state"><h3>Poucas palavras para o quiz</h3></div>`; return; }
+      if (!state.vqQuestions.length) {container.innerHTML = `<div class="duo-card empty-state"><h3>Poucas palavras para o quiz</h3></div>`; return;}
       if (state.vqIndex >= state.vqQuestions.length) {
         const t = state.vqQuestions.length, pct = Math.round((state.vqScore / t) * 100);
         container.innerHTML = `<div class="duo-card quiz-summary"><div class="score-ring"><strong>${pct}%</strong><span>${state.vqScore}/${t}</span></div><h2 style="font-weight:900; color:var(--navy);">Treino concluído!</h2><button class="btn btn-green mt-12" id="vqRetryBtn">Novas palavras</button></div>`;
-        document.getElementById('vqRetryBtn').addEventListener('click', () => { state.vqQuestions = []; renderVocabTab(); });
+        document.getElementById('vqRetryBtn').addEventListener('click', () => {state.vqQuestions = []; renderVocabTab();});
         return;
       }
       const q = state.vqQuestions[state.vqIndex];
@@ -4200,13 +4502,13 @@ ${sampledText}`;
           </div>
           <div class="options-grid mt-12">
             ${q.options.map((opt, idx) => {
-              let cls = 'option-btn';
-              if (state.vqAnswered) {
-                if (idx === q.answer) cls += ' correct';
-                else if (idx === q.selected) cls += ' wrong';
-              }
-              return `<button class="${cls}" data-vqopt="${idx}" ${state.vqAnswered ? 'disabled' : ''}><span class="option-letter">${letters[idx]}</span><span>${escapeHtml(opt)}</span></button>`;
-            }).join('')}
+        let cls = 'option-btn';
+        if (state.vqAnswered) {
+          if (idx === q.answer) cls += ' correct';
+          else if (idx === q.selected) cls += ' wrong';
+        }
+        return `<button class="${cls}" data-vqopt="${idx}" ${state.vqAnswered ? 'disabled' : ''}><span class="option-letter">${letters[idx]}</span><span>${escapeHtml(opt)}</span></button>`;
+      }).join('')}
           </div>
           ${state.vqAnswered ? `
             <div class="duo-feedback-banner ${ok ? 'ok' : 'err'}">
@@ -4217,14 +4519,14 @@ ${sampledText}`;
       `;
       container.querySelectorAll('[data-vqopt]').forEach(b => b.addEventListener('click', () => {
         q.selected = Number(b.dataset.vqopt); state.vqAnswered = true;
-        if (q.selected === q.answer) { state.vqScore++; addXP(10); }
+        if (q.selected === q.answer) {state.vqScore++; addXP(10);}
         renderVocabTab();
       }));
-      document.getElementById('vqNextBtn')?.addEventListener('click', () => { state.vqIndex++; state.vqAnswered = false; renderVocabTab(); });
+      document.getElementById('vqNextBtn')?.addEventListener('click', () => {state.vqIndex++; state.vqAnswered = false; renderVocabTab();});
     }
 
     // ---------- ABA 4: DICIONÁRIO ----------
-    function toggleSaveDictionaryItem({ en, pt, type, episode, note }) {
+    function toggleSaveDictionaryItem({en, pt, type, episode, note}) {
       const idx = state.dictionary.findIndex(i => i.en.trim().toLowerCase() === en.trim().toLowerCase());
       if (idx >= 0) {
         state.dictionary.splice(idx, 1);
@@ -4257,8 +4559,8 @@ ${sampledText}`;
         listEl.innerHTML = `<div class="duo-card empty-state"><h3>Nada por aqui ainda</h3><p>Salve falas e palavras ou toque em "+ Nota".</p></div>`;
         return;
       }
-      const lbl = { phrase: 'Frase', word: 'Palavra', expression: 'Expressão', note: 'Nota' };
-      const bdg = { phrase: 'badge-blue', word: 'badge-green', expression: 'badge-purple', note: 'badge-gold' };
+      const lbl = {phrase: 'Frase', word: 'Palavra', expression: 'Expressão', note: 'Nota'};
+      const bdg = {phrase: 'badge-blue', word: 'badge-green', expression: 'badge-purple', note: 'badge-gold'};
       listEl.innerHTML = filtered.map(item => `
         <div class="dict-card">
           <div class="row-between" style="align-items:flex-start;">
@@ -4318,12 +4620,12 @@ ${sampledText}`;
     // ---------- ABA 5: FALA ----------
     function getSpeakItems() {
       if (state.speakSource === 'quiz') {
-        return getActiveQuiz().map((q, i) => ({ id: `q-${i}`, label: `Pergunta #${i + 1}`, text: getQuizAudioText(q), pt: q.questionPt || '' }));
+        return getActiveQuiz().map((q, i) => ({id: `q-${i}`, label: `Pergunta #${i + 1}`, text: getQuizAudioText(q), pt: q.questionPt || ''}));
       }
       const ep = getActiveEpisode();
       return (ep?.lines || []).map(l => {
-        const { cleanText } = stripSpeakerPrefix(l.text);
-        return { id: `l-${l.index}`, label: `Fala #${l.index}`, text: cleanText, pt: state.translationCache[l.text] || state.translationCache[cleanText] || '' };
+        const {cleanText} = stripSpeakerPrefix(l.text);
+        return {id: `l-${l.index}`, label: `Fala #${l.index}`, text: cleanText, pt: state.translationCache[l.text] || state.translationCache[cleanText] || ''};
       });
     }
 
@@ -4381,8 +4683,8 @@ ${sampledText}`;
 
     function toggleSpeechRecording() {
       const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (!SR) { showToast('Reconhecimento de voz indisponível aqui.'); return; }
-      if (state.isRecording && state.recognition) { state.recognition.stop(); return; }
+      if (!SR) {showToast('Reconhecimento de voz indisponível aqui.'); return;}
+      if (state.isRecording && state.recognition) {state.recognition.stop(); return;}
       const rec = new SR();
       rec.lang = 'en-US'; rec.interimResults = true; rec.maxAlternatives = 1;
       state.recognition = rec;
@@ -4411,7 +4713,7 @@ ${sampledText}`;
         if (finalTxt.trim()) showSpeechComparison(finalTxt.trim());
         else desc.textContent = 'Tente falar mais perto do microfone.';
       };
-      try { rec.start(); } catch { state.isRecording = false; btn.classList.remove('recording'); }
+      try {rec.start();} catch {state.isRecording = false; btn.classList.remove('recording');}
     }
 
     // =========================================================================
@@ -4420,7 +4722,7 @@ ${sampledText}`;
     function bindEvents() {
       document.querySelectorAll('.nav-item').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
       document.querySelectorAll('[data-close-modal]').forEach(b => b.addEventListener('click', () => closeModal(b.dataset.closeModal)));
-      document.querySelectorAll('.modal-backdrop').forEach(m => m.addEventListener('click', e => { if (e.target === m) m.classList.remove('open'); }));
+      document.querySelectorAll('.modal-backdrop').forEach(m => m.addEventListener('click', e => {if (e.target === m) m.classList.remove('open');}));
 
       // Botão pasta srt/ (File System Access API + fallback webkitdirectory)
       document.getElementById('syncFolderBtn').addEventListener('click', async () => {
@@ -4430,7 +4732,7 @@ ${sampledText}`;
         }
         if ('showDirectoryPicker' in window) {
           try {
-            const handle = await window.showDirectoryPicker({ mode: 'read' });
+            const handle = await window.showDirectoryPicker({mode: 'read'});
             await syncFromDirectoryHandle(handle, false);
             return;
           } catch (e) {
@@ -4452,17 +4754,17 @@ ${sampledText}`;
       });
 
       const dz = document.getElementById('uploadDropZone');
-      dz.addEventListener('dragover', e => { e.preventDefault(); dz.classList.add('dragover'); });
+      dz.addEventListener('dragover', e => {e.preventDefault(); dz.classList.add('dragover');});
       dz.addEventListener('dragleave', () => dz.classList.remove('dragover'));
       dz.addEventListener('drop', async e => {
         e.preventDefault(); dz.classList.remove('dragover');
         if (e.dataTransfer.files?.length) await importSRTFiles(e.dataTransfer.files, false);
       });
 
-      document.getElementById('backToLibraryBtn').addEventListener('click', () => { state.episodeView = 'library'; renderEpisodeTab(); });
+      document.getElementById('backToLibraryBtn').addEventListener('click', () => {state.episodeView = 'library'; renderEpisodeTab();});
       document.getElementById('jumpToQuizFromEpBtn').addEventListener('click', () => switchTab('quiz'));
-      document.getElementById('loadMoreLinesBtn').addEventListener('click', () => { state.visibleLinesLimit += LINES_PER_PAGE; renderTranscriptView(); });
-      document.getElementById('transcriptSearch').addEventListener('input', e => { state.transcriptQuery = e.target.value; state.visibleLinesLimit = LINES_PER_PAGE; renderTranscriptView(); });
+      document.getElementById('loadMoreLinesBtn').addEventListener('click', () => {state.visibleLinesLimit += LINES_PER_PAGE; renderTranscriptView();});
+      document.getElementById('transcriptSearch').addEventListener('input', e => {state.transcriptQuery = e.target.value; state.visibleLinesLimit = LINES_PER_PAGE; renderTranscriptView();});
       document.getElementById('toggleTimestampsBtn').addEventListener('click', e => {
         state.showTimestamps = !state.showTimestamps;
         e.currentTarget.className = `btn ${state.showTimestamps ? 'btn-blue' : 'btn-outline'} btn-sm`;
@@ -4490,9 +4792,9 @@ ${sampledText}`;
         const ep = getActiveEpisode();
         const l = ep?.lines.find(x => x.index === state.currentLineIndex);
         if (!l) return;
-        const { cleanText } = stripSpeakerPrefix(l.text);
+        const {cleanText} = stripSpeakerPrefix(l.text);
         const pt = document.getElementById('lineModalEditPt').value.trim() || state.translationCache[l.text] || state.translationCache[cleanText] || '';
-        const saved = toggleSaveDictionaryItem({ en: l.text, pt, type: 'phrase', episode: ep.fullTitle || ep.title, note: '' });
+        const saved = toggleSaveDictionaryItem({en: l.text, pt, type: 'phrase', episode: ep.fullTitle || ep.title, note: ''});
         updateSaveBtnUI(document.getElementById('lineModalSaveBtn'), saved);
         renderTranscriptView();
         renderDictionaryTab();
@@ -4508,12 +4810,12 @@ ${sampledText}`;
       document.getElementById('lineModalToggleEditBtn').addEventListener('click', e => {
         const w = document.getElementById('lineModalEditPtWrap');
         w.classList.toggle('hidden');
-        if (!w.classList.contains('hidden')) { e.target.textContent = 'Aplicar'; document.getElementById('lineModalEditPt').focus(); }
+        if (!w.classList.contains('hidden')) {e.target.textContent = 'Aplicar'; document.getElementById('lineModalEditPt').focus();}
         else {
           e.target.textContent = 'Editar';
           const l = getActiveEpisode()?.lines.find(x => x.index === state.currentLineIndex);
           const v = document.getElementById('lineModalEditPt').value.trim();
-          if (l && v) { saveTranslationCache(l.text, v); document.getElementById('lineModalPt').textContent = v; showToast('Tradução salva!'); }
+          if (l && v) {saveTranslationCache(l.text, v); document.getElementById('lineModalPt').textContent = v; showToast('Tradução salva!');}
         }
       });
       document.getElementById('lineModalPracticeBtn').addEventListener('click', () => {
@@ -4542,8 +4844,8 @@ ${sampledText}`;
       }));
 
       // Dicionário
-      document.getElementById('dictSearch').addEventListener('input', e => { state.dictQuery = e.target.value; renderDictionaryTab(); });
-      document.querySelectorAll('[data-dict-filter]').forEach(b => b.addEventListener('click', () => { state.dictFilter = b.dataset.dictFilter; renderDictionaryTab(); }));
+      document.getElementById('dictSearch').addEventListener('input', e => {state.dictQuery = e.target.value; renderDictionaryTab();});
+      document.querySelectorAll('[data-dict-filter]').forEach(b => b.addEventListener('click', () => {state.dictFilter = b.dataset.dictFilter; renderDictionaryTab();}));
       document.getElementById('addManualNoteBtn').addEventListener('click', () => openNoteModal());
       document.getElementById('noteAutoTranslateBtn').addEventListener('click', async () => {
         const en = document.getElementById('noteEnInput').value.trim();
@@ -4562,12 +4864,12 @@ ${sampledText}`;
           note: document.getElementById('noteMemoInput').value.trim(),
         };
         if (id) Object.assign(state.dictionary.find(i => i.id === id) || {}, payload);
-        else { state.dictionary.unshift({ id: `d-${Date.now()}`, ...payload, createdAt: new Date().toISOString() }); addXP(3, 'Nota criada'); }
+        else {state.dictionary.unshift({id: `d-${Date.now()}`, ...payload, createdAt: new Date().toISOString()}); addXP(3, 'Nota criada');}
         saveJSON(STORAGE_KEYS.dictionary, state.dictionary);
         updateDictBadge(); closeModal('noteModal'); renderDictionaryTab();
       });
       document.getElementById('exportDictBtn').addEventListener('click', () => {
-        const url = URL.createObjectURL(new Blob([JSON.stringify(state.dictionary, null, 2)], { type: 'application/json' }));
+        const url = URL.createObjectURL(new Blob([JSON.stringify(state.dictionary, null, 2)], {type: 'application/json'}));
         const a = document.createElement('a'); a.href = url; a.download = 'legendalab-dicionario.json'; a.click(); URL.revokeObjectURL(url);
       });
 
@@ -4576,11 +4878,11 @@ ${sampledText}`;
         state.speakSource = b.dataset.speakSource; state.speakIndex = 0; state.speakShowPt = false;
         document.getElementById('speechResultArea').classList.add('hidden'); renderSpeakTab();
       }));
-      document.getElementById('speakSelect').addEventListener('change', e => { state.speakIndex = Number(e.target.value); state.speakShowPt = false; document.getElementById('speechResultArea').classList.add('hidden'); renderSpeakTab(); });
-      document.getElementById('speakPrevBtn').addEventListener('click', () => { const n = getSpeakItems().length; if (n) { state.speakIndex = (state.speakIndex - 1 + n) % n; state.speakShowPt = false; document.getElementById('speechResultArea').classList.add('hidden'); renderSpeakTab(); } });
-      document.getElementById('speakNextBtn').addEventListener('click', () => { const n = getSpeakItems().length; if (n) { state.speakIndex = (state.speakIndex + 1) % n; state.speakShowPt = false; document.getElementById('speechResultArea').classList.add('hidden'); renderSpeakTab(); } });
-      document.getElementById('speakListenBtn').addEventListener('click', () => { const it = getSpeakItems()[state.speakIndex]; if (it) speakText(it.text, 0.92); });
-      document.getElementById('speakSlowBtn').addEventListener('click', () => { const it = getSpeakItems()[state.speakIndex]; if (it) speakText(it.text, 0.68); });
+      document.getElementById('speakSelect').addEventListener('change', e => {state.speakIndex = Number(e.target.value); state.speakShowPt = false; document.getElementById('speechResultArea').classList.add('hidden'); renderSpeakTab();});
+      document.getElementById('speakPrevBtn').addEventListener('click', () => {const n = getSpeakItems().length; if (n) {state.speakIndex = (state.speakIndex - 1 + n) % n; state.speakShowPt = false; document.getElementById('speechResultArea').classList.add('hidden'); renderSpeakTab();} });
+      document.getElementById('speakNextBtn').addEventListener('click', () => {const n = getSpeakItems().length; if (n) {state.speakIndex = (state.speakIndex + 1) % n; state.speakShowPt = false; document.getElementById('speechResultArea').classList.add('hidden'); renderSpeakTab();} });
+      document.getElementById('speakListenBtn').addEventListener('click', () => {const it = getSpeakItems()[state.speakIndex]; if (it) speakText(it.text, 0.92);});
+      document.getElementById('speakSlowBtn').addEventListener('click', () => {const it = getSpeakItems()[state.speakIndex]; if (it) speakText(it.text, 0.68);});
       document.getElementById('speakTogglePtBtn').addEventListener('click', async () => {
         state.speakShowPt = !state.speakShowPt;
         const it = getSpeakItems()[state.speakIndex];
@@ -4637,7 +4939,7 @@ ${sampledText}`;
           state.quizzes[getActiveEpisode().id] = arr; saveJSON(STORAGE_KEYS.quizzes, state.quizzes);
           state.quizIndex = 0; state.quizScore = 0; state.quizAnswered = false; state.quizDone = false;
           closeModal('quizManagerModal'); renderQuizTab(); showToast('Quiz atualizado!');
-        } catch (e) { showToast(`JSON inválido: ${e.message}`); }
+        } catch (e) {showToast(`JSON inválido: ${e.message}`);}
       });
       document.getElementById('resetQuizDefaultBtn').addEventListener('click', () => {
         const ep = getActiveEpisode();
@@ -4675,7 +4977,7 @@ ${sampledText}`;
         renderGamifyBar(); closeModal('settingsModal'); showToast('Configurações salvas!');
       });
       document.getElementById('clearCacheBtn').addEventListener('click', () => {
-        state.translationCache = { ...SAMPLE_TRANSLATIONS };
+        state.translationCache = {...SAMPLE_TRANSLATIONS};
         saveJSON(STORAGE_KEYS.translations, state.translationCache);
         showToast('Cache limpo!'); renderVocabTab();
       });
@@ -4710,4 +5012,5 @@ ${sampledText}`;
     boot();
   </script>
 </body>
+
 </html>
